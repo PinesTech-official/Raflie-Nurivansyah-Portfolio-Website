@@ -1069,7 +1069,7 @@ function Education() {
               background: `radial-gradient(circle at top right, ${C.accent}10 0%, transparent 70%)`,
             }} />
             <div style={{ ...sans, fontSize: "0.68rem", fontWeight: 700, color: C.accent, letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: 14 }}>
-              Current · 2021 – 2026
+              2021 – 2026
             </div>
             <h3 style={{ ...display, fontSize: "clamp(1.05rem, 2.5vw, 1.4rem)", fontWeight: 400, color: C.text, lineHeight: 1.25, marginBottom: 8 }}>
               Madura State Polytechnic
